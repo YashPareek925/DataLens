@@ -103,5 +103,5 @@ Open docs at: **http://127.0.0.1:8000/docs**
 
 ## 👨‍💻 Author
 
-**Your Name** | BCA Student — Maharshi Dayanand University Ajmer  
-[GitHub](https://github.com/yourusername) • [LinkedIn](https://linkedin.com/in/yourprofile)
+**Yash Pareek** | BCA Student — Maharshi Dayanand University Ajmer  
+[GitHub](https://github.com/YashPareek925/) • [LinkedIn](www.linkedin.com/in/yash-pareek-475765341)
